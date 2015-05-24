@@ -1,5 +1,5 @@
 Welcome to the TrinityAdminRU wiki!
-
+{{{
 -----------------------------
 --
 -- TrinityAdmin Версии 3.x
@@ -772,3 +772,4 @@ function Return_ruRU()
 }
 end
 
+}} }
